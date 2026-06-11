@@ -1,0 +1,262 @@
+/* ================= GLOBAL ================= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    scroll-behavior: smooth;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    position: relative;
+}
+
+.logo h2 {
+    color: #d590ea;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* LINKS */
+.links-container {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.links-container a {
+    color: white;
+    text-decoration: none;
+    padding: 0 20px;
+    font-weight: bold;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.links-container a:hover {
+    background-color: #d590ea;
+    transition: 0.3s;
+    color: black;
+}
+
+/* ================= HAMBURGER ================= */
+#sidbar-active {
+    display: none;
+}
+
+.open-sidebar-button,
+.close-sidebar-button {
+    display: none;
+    cursor: pointer;
+}
+
+/* overlay */
+#overlay {
+    display: none;
+}
+
+/* ================= HERO ================= */
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url(../images/hero.png);  
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 150px;
+    text-align: center;
+}
+
+.intro h1 {
+    color: white;
+}
+
+.intro h2 {
+    color: rgb(216, 190, 239);
+}
+
+/* BUTTONS */
+.intro button {
+    border: none;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    border-radius: 30px;
+    width: 135px;
+    height: 55px;
+    cursor: pointer;
+    margin: 10px;
+    box-shadow: 0 0 8px rgb(216,190,239);
+}
+
+.intro button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 12px white;
+    transition: 0.2s;
+}
+
+/* ================= SERVICES ================= */
+.services {
+    padding: 60px 20px;
+}
+
+#servicesheading {
+    color: white;
+    text-align: center;
+}
+
+.headingunderlines {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+.headingunderlines{
+margin-bottom: 40px;
+}
+
+.circle1,
+.circle2 {
+    width: 10px;
+    height: 10px;
+    background: white;
+    border-radius: 50%;
+}
+
+.linesegment {
+    width: 120px;
+    height: 6px;
+    background: white;
+    border-radius: 5px;
+}
+
+/* SERVICE BOXES */
+.servicesplans {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.servicesplans .plan {
+    width: 300px;
+    border: 1px solid white;
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+.servicesplans .plan img {
+    width: 80%;
+    border-radius: 10px;
+}
+
+/* ================= ABOUT ================= */
+.aboutus {
+    padding: 60px 20px;
+}
+
+.aboutus h2 {
+    color: white;
+    text-align: center;
+}
+
+.textandimage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.aboutpara {
+    font-size: 18px;
+    color: white;
+    max-width: 600px;
+}
+
+.aboutus img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgb(216,190,239);
+}
+
+/* ================= CONTACT ================= */
+.contactustext h2 {
+    color: white;
+    text-align: center;
+}
+
+.contactus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.contactus .image img {
+    width: 400px;
+    height: 500px;
+}
+
+.contactus form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contactus form label {
+    color: white;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.contactus form input,
+.contactus form textarea {
+    width: 500px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.contactus form textarea {
+    height: 180px;
+}
+
+/* SUBMIT BUTTON */
+#message {
+    margin-top: 10px;
+    width: 135px;
+    height: 45px;
+    border-radius: 30px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#message:hover {
+    background: black;
+    color: white;
+    border: 1px solid white;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
