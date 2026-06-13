@@ -100,7 +100,10 @@ nav {
     margin: 10px;
     box-shadow: 0 0 8px rgb(216,190,239);
 }
-
+.intro button a {
+    color: white;
+    text-decoration: none;
+}
 .intro button:hover {
     transform: translateY(-3px);
     box-shadow: 0 0 12px white;
