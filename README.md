@@ -6,6 +6,7 @@ A modern and fully responsive portfolio website built using HTML, CSS, and JavaS
 
 * Responsive design for desktop, tablet, and mobile devices
 * Modern hero section with typing animation
+* Download CV
 * Mobile navigation menu with hamburger sidebar
 * Services showcase section
 * About Me section
